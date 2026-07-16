@@ -1,0 +1,37 @@
+{
+  "name": "ship-loop",
+  "version": "1.0.0",
+  "description": "A shipping loop for Codex: frame and grill the plan, implement, then run a definition-of-done gate (verify -> simplify -> independent cross-model review -> structure review -> runtime smoke -> commit) before calling work complete. Claude is the independent reviewer, because the reviewer must never be the model that wrote the code.",
+  "skills": "./skills/",
+  "author": {
+    "name": "jamesst78",
+    "url": "https://github.com/jamesst78"
+  },
+  "keywords": [
+    "code-review",
+    "workflow",
+    "quality-gate",
+    "cross-model-review",
+    "refactoring"
+  ],
+  "interface": {
+    "displayName": "Ship Loop",
+    "shortDescription": "Definition-of-done gate with cross-model review",
+    "longDescription": "A repeatable loop for shipping work correctly rather than plausibly. It front-loads thinking (enumerate the problem space, grill the plan), separates design from implementation, and ends with a definition-of-done gate where each layer catches a class of failure the cheaper layers miss: verify, simplify, independent review, structure review, runtime smoke, commit. Its core idea is model diversity: a model re-reading its own work reproduces its own blind spots, so the independent-review layer runs Claude (via the claude-review skill) against code Codex wrote. Ships a Stop hook that blocks a turn when a slice edited code but the two most-skipped layers -- simplify and structure review -- show no sign of having run.",
+    "developerName": "jamesst78",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use ship-loop to implement this slice end-to-end and run the gate to green.",
+      "Run the ship-loop completion gate on my current changes.",
+      "Get an independent Claude review of this diff."
+    ],
+    "websiteURL": "https://github.com/mstfash/skills"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/jamesst78/ship-loop-codex",
+  "repository": "https://github.com/jamesst78/ship-loop-codex"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ship-loop-codex",
+  "interface": {
+    "displayName": "Ship Loop for Codex"
+  },
+  "plugins": [
+    {
+      "name": "ship-loop",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ship-loop"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

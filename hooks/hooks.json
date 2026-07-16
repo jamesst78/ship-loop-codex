@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$HOME/.codex/hooks/ship-loop-gate.py\"",
+            "timeout": 30,
+            "statusMessage": "checking ship-loop gate"
+          }
+        ]
+      }
+    ]
+  }
+}
